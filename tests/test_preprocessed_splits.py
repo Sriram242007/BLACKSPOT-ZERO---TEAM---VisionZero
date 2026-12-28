@@ -8,7 +8,7 @@ from pathlib import Path
 
 import pandas as pd
 
-PROCESSED_ROOT = Path(r"c:\Users\Sriram.S\SafeWay Twin\data\processed")
+PROCESSED_ROOT = Path(__file__).resolve().parents[1] / "data" / "processed"
 
 
 def test_bharatpothole_no_leakage_and_valid_yolo():
